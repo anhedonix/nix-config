@@ -16,6 +16,9 @@
   home = {
     username = primaryUser;
     stateVersion = "25.05";
+    sessionPath = [
+      "${config.home.homeDirectory}/.local/bin"
+    ];
     sessionVariables = {
       # shared environment variables
     };
