@@ -9,7 +9,7 @@
 
     onActivation = {
       autoUpdate = true;
-      upgrade = true;
+      upgrade = false;
       cleanup = "uninstall";
     };
 
@@ -58,6 +58,7 @@
 
       # --- Security ---
       "1password" # password manager
+      "gpg-suite" # GPG Keychain, GPG Mail, pinentry
 
       # --- Browsers ---
       "brave-browser" # privacy-focused browser
@@ -96,7 +97,7 @@
   # Skip already-installed MAS apps (HOMEBREW_BUNDLE_MAS_SKIP) while keeping
   # them in the Brewfile so cleanup = "uninstall" does not remove them.
   # Detect via App Store adam IDs on /Applications (mas list often hangs).
-  # Missing apps still install; casks/brews still upgrade (upgrade = true).
+  # Missing apps still install. Existing casks and brews are not upgraded (upgrade = false).
   system.activationScripts.homebrew.text = lib.mkForce ''
     echo >&2 "Homebrew bundle..."
     if [ -f "${config.homebrew.prefix}/bin/brew" ]; then

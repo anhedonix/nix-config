@@ -134,7 +134,7 @@ From [`darwin/homebrew.nix`](darwin/homebrew.nix):
 
 | Kind | Packages |
 |------|----------|
-| Casks | Hidden Bar, Raycast, Karabiner-Elements, BetterDisplay, CleanShot, Figma beta, Cursor, Podman Desktop, Ghostty, VS Code, Zed, GitHub Desktop, Git Credential Manager, Discord, Slack beta, Signal, 1Password, Brave, Zen, Anki, Freeplane, Obsidian, JDownloader, Spotify |
+| Casks | Hidden Bar, Raycast, Karabiner-Elements, BetterDisplay, CleanShot, Figma beta, Cursor, Podman Desktop, Ghostty, VS Code, Zed, GitHub Desktop, Git Credential Manager, Discord, Slack beta, Signal, 1Password, GPG Suite, Brave, Zen, Anki, Freeplane, Obsidian, JDownloader, Spotify |
 | Brews | `podman`, `prettier` |
 | MAS | WhatsApp, GoodNotes3 |
 
@@ -148,7 +148,7 @@ Podman with `dockerCompat` (no Docker daemon) via [`linux/podman.nix`](linux/pod
 
 Linux nixpkgs GUI fallbacks ([`linux/home/packages.nix`](linux/home/packages.nix)): `code-cursor`, `ghostty`, `emacs` (no Flathub / Doom parity).
 
-Mac-only (not replicated): Hidden Bar, Raycast, Karabiner, BetterDisplay, CleanShot, Figma, Git Credential Manager, GoodNotes.
+Mac-only (not replicated): Hidden Bar, Raycast, Karabiner, BetterDisplay, CleanShot, Figma, Git Credential Manager, GPG Suite, GoodNotes.
 
 ### Fonts
 
