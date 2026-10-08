@@ -18,6 +18,7 @@
 
       # --- Package management ---
       bun
+      uv # Python package and project manager
 
       # --- Files & search ---
       tree # directory tree listing
@@ -36,11 +37,15 @@
       biome # JS/TS linter and formatter
       nixfmt # Nix formatter (RFC style)
       prettier # code formatter (parity with Mac Homebrew)
+      rustup # Rust toolchain installer
 
       # --- Media ---
       yt-dlp # video/audio downloader
       ffmpeg # media conversion
       ollama # local LLM runtime
+
+      # --- Typesetting ---
+      texliveFull # full TeX Live: pdflatex, latexmk, and PDF packages
     ];
   };
 }
