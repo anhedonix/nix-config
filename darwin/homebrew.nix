@@ -81,6 +81,9 @@
 
       # --- Formatting ---
       "prettier" # code formatter
+
+      # --- Reverse engineering ---
+      "ghidra" # reverse-engineering suite; pulls in openjdk@25 (used by REA)
     ];
 
     taps = [ ];
