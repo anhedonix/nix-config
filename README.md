@@ -106,6 +106,7 @@ nix-config/
 |---------|----------|---------|
 | `sdr` | macOS | `darwin-rebuild switch --flake …/darwin#amagaji-mac` |
 | `snr` | Linux | `sudo nixos-rebuild switch --flake …/linux#tp14s` |
+| `sdu` | both | `nix flake update` for this platform’s flake (`darwin/` or `linux/`) |
 | `gss` | both | Ensure GitHub SSH commit signing (`ensure-git-ssh-signing`) |
 | `zvi` | both | Edit `common/shell.nix` in neovim |
 | `srz` | both | `source ~/.zshrc` |

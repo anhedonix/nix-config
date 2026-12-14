@@ -9,7 +9,8 @@
       neovim # modal text editor
       tmux # terminal multiplexer
       joplin-desktop # note-taking app
-      jetbrains.goland
+      # Newer nixpkgs moved GoLand to the top level; the Linux lock predates that.
+      (pkgs.goland or pkgs.jetbrains.goland)
       jetbrains-toolbox
 
       # --- System monitors ---
