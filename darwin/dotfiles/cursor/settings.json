@@ -1,6 +1,8 @@
 {
-    "window.autoDetectColorScheme": true,
+    "window.autoDetectColorScheme": false,
     "editor.formatOnSave": true,
     "git.blame.editorDecoration.enabled": true,
-    "cursor.composer.conversationDensity": "detailed"
+    "cursor.composer.showEmptyStateTips": false,
+    "cursor.composer.codeBlockWordWrap": true,
+    "workbench.colorTheme": "Cursor Light"
 }
