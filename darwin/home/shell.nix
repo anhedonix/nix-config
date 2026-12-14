@@ -7,7 +7,9 @@ in
     shellAliases = {
       # Ensure HM profiles dir exists (Determinate Nix often omits the global one).
       sdr = "mkdir -p ~/.local/state/nix/profiles && sudo darwin-rebuild switch --flake ${flakeDir}/darwin#amagaji-mac";
-      sdu = "nix flake update --flake ${flakeDir}/darwin";
+      # Determinate Nix (`nix.enable = false`) does not pick up nix-darwin's
+      # experimental-features, so pass them on the CLI.
+      sdu = "nix --extra-experimental-features 'nix-command flakes' flake update --flake ${flakeDir}/darwin";
     };
 
     # Warn, then run real Homebrew (alias-only stub broke brew / dependent CLIs).
