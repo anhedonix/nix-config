@@ -33,7 +33,7 @@
       "figma@beta" # UI/UX design (beta)
 
       # --- Dev tools & IDEs ---
-      "cursor" # AI code editor
+      "grok-build-app" # Grok Build (formerly Cursor)
       "podman-desktop" # Podman GUI and engine
       "ghostty" # GPU-accelerated terminal
       "visual-studio-code" # code editor

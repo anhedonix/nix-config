@@ -134,7 +134,7 @@ From [`darwin/homebrew.nix`](darwin/homebrew.nix):
 
 | Kind | Packages |
 |------|----------|
-| Casks | Hidden Bar, Raycast, Karabiner-Elements, BetterDisplay, CleanShot, Figma beta, Cursor, Podman Desktop, Ghostty, VS Code, Zed, GitHub Desktop, Git Credential Manager, Discord, Slack beta, Signal, 1Password, GPG Suite, Brave, Zen, Anki, Freeplane, Obsidian, JDownloader, Spotify |
+| Casks | Hidden Bar, Raycast, Karabiner-Elements, BetterDisplay, CleanShot, Figma beta, Grok Build, Podman Desktop, Ghostty, VS Code, Zed, GitHub Desktop, Git Credential Manager, Discord, Slack beta, Signal, 1Password, GPG Suite, Brave, Zen, Anki, Freeplane, Obsidian, JDownloader, Spotify |
 | Brews | `podman`, `prettier` |
 | MAS | WhatsApp, GoodNotes3 |
 
