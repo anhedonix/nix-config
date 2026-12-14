@@ -84,6 +84,9 @@
 
       # --- Reverse engineering ---
       "ghidra" # reverse-engineering suite; pulls in openjdk@25 (used by REA)
+
+      # --- Security ---
+      "gnupg" # GnuPG CLI (gpg); GPG Suite cask is the GUI
     ];
 
     taps = [ ];

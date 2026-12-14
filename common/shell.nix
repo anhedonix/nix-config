@@ -29,6 +29,8 @@ in
     };
 
     initContent = ''
+      export GPG_TTY=$(tty)
+
       if [[ -o interactive ]] && [[ ! -f ~/.ssh/id_ed25519_github_signing || ! -f ~/.ssh/id_ed25519_github_signing.github ]]; then
         ensure-git-ssh-signing || true
       fi
