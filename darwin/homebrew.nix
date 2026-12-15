@@ -24,6 +24,7 @@
       "hiddenbar" # menu bar icon hider
       "raycast" # launcher and productivity
       "karabiner-elements" # keyboard remapper
+      "hex" # local voice dictation (anomalyco/tap)
 
       # --- Display & capture ---
       "betterdisplay" # display scaling and control
@@ -89,7 +90,9 @@
       "gnupg" # GnuPG CLI (gpg); GPG Suite cask is the GUI
     ];
 
-    taps = [ ];
+    taps = [
+      "anomalyco/tap" # Hex voice dictation
+    ];
 
     masApps = {
       # --- Mac App Store ---
