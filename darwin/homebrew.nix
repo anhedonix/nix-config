@@ -24,7 +24,7 @@
       "hiddenbar" # menu bar icon hider
       "raycast" # launcher and productivity
       "karabiner-elements" # keyboard remapper
-      "hex" # local voice dictation (anomalyco/tap)
+      "anomalyco/tap/hex" # local voice dictation
 
       # --- Display & capture ---
       "betterdisplay" # display scaling and control
@@ -91,7 +91,10 @@
     ];
 
     taps = [
-      "anomalyco/tap" # Hex voice dictation
+      {
+        name = "anomalyco/tap"; # Hex voice dictation
+        trusted = true;
+      }
     ];
 
     masApps = {
