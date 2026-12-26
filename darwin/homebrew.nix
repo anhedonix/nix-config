@@ -79,6 +79,7 @@
     brews = [
       # --- Containers ---
       "podman" # Podman CLI (Brew-only; pairs with podman-desktop cask)
+      "krunkit" # libkrun VM launcher required by Podman machines on macOS
 
       # --- Formatting ---
       "prettier" # code formatter
