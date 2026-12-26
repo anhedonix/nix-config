@@ -4,5 +4,5 @@
     "git.blame.editorDecoration.enabled": true,
     "cursor.composer.showEmptyStateTips": false,
     "cursor.composer.codeBlockWordWrap": true,
-    "workbench.colorTheme": "Cursor Light"
+    "workbench.colorTheme": "Cursor Dark"
 }
